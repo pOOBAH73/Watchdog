@@ -1,11 +1,11 @@
 {
   "MediaMarkt": {
-    "status": "unavailable",
+    "status": "available",
     "failed_runs": 0
   },
   "Saturn": {
     "status": "unavailable",
-    "failed_runs": 0
+    "failed_runs": 1
   },
   "PlayStation Direct": {
     "status": "unavailable",
