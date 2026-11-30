@@ -4,8 +4,8 @@
     "failed_runs": 0
   },
   "Saturn": {
-    "status": "unavailable",
-    "failed_runs": 1
+    "status": "available",
+    "failed_runs": 0
   },
   "PlayStation Direct": {
     "status": "unavailable",
