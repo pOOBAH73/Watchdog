@@ -1,7 +1,7 @@
 {
   "MediaMarkt": {
     "status": "available",
-    "failed_runs": 5
+    "failed_runs": 6
   },
   "Saturn": {
     "status": "available",
